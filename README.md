@@ -1,16 +1,22 @@
-## Hi there 👋
 
-<!--
-**Nha-Leclerc/Nha-Leclerc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I’m Sopheap Sotheapanha 👋
 
-Here are some ideas to get you started:
+Student from Phnom Penh, Cambodia 🇰🇭, studying at the Cambodia Academy of Digital Technology (CADT).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Digital Literacy & AI
+
+- 🔎 **Information literacy:** finding and evaluating information.
+- 📚 **Research and digital ethics:** citing sources with APA 7 and Zotero, and using information responsibly.
+- 🤖 **How AI works and prompt engineering:** understanding AI basics and writing clear prompts, including a lab on spotting fake bank SMS.
+- ⚖️ **AI ethics and governance:** looking at how AI should be used fairly and safely.
+- 🛠️ **AI tools for research and learning:** using AI to support study and research.
+
+## Skills
+
+Languages: Python,C
+Areas: Web app development, game development, prompt engineering, vibe coder
+
+## Get in touch
+
+- 📧 Email: `sopheap.sotheapanha896@gmail.com`
+
