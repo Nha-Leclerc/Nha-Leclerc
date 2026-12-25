@@ -1,7 +1,7 @@
 
 # Hi, I’m Sopheap Sotheapanha 👋
 
-Student from Phnom Penh, Cambodia 🇰🇭, studying at the Cambodia Academy of Digital Technology (CADT).
+Student from Battambang, studying at the Cambodia Academy of Digital Technology (CADT).
 
 ## Digital Literacy & AI
 
