@@ -1,9 +1,10 @@
 
-# Hi, I’m Sopheap Sotheapanha 👋
+# My Digital Literacy & AI Portfolio 👋
+##About me
 
 Student from Battambang, studying at the Cambodia Academy of Digital Technology (CADT).
 
-## Digital Literacy & AI
+## What I learned
 
 - 🔎 **Information literacy:** finding and evaluating information.
 - 📚 **Research and digital ethics:** citing sources with APA 7 and Zotero, and using information responsibly.
@@ -11,11 +12,9 @@ Student from Battambang, studying at the Cambodia Academy of Digital Technology 
 - ⚖️ **AI ethics and governance:** looking at how AI should be used fairly and safely.
 - 🛠️ **AI tools for research and learning:** using AI to support study and research.
 
-## Skills
+## Tools I used
 
-Languages: Python,C
-Areas: Web app development, game development, prompt engineering, vibe coder
-
+Claude, Gemini, ChatGPT, Zotero
 ## Get in touch
 
 - 📧 Email: `sopheap.sotheapanha896@gmail.com`
