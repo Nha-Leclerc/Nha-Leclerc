@@ -3,7 +3,8 @@
 
 ## About me🥀
 
-Student from Battambang, studying at the Cambodia Academy of Digital Technology (CADT).
+-I am a Data Science and AI student at the Cambodia Academy of Digital Technology.
+-I am interested in how data and artificial intelligence can be used responsibly to solve practical problems. I am currently building my foundation in Python, digital literacy and the effective use of AI tools.
 
 ## What I learned
 
